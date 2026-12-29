@@ -6,13 +6,12 @@
 
 **A personal AI assistant for Windows that you talk to or type to**
 
-[![Release](https://img.shields.io/github/v/release/termuxofficialteam-byte/ITACHI)](https://github.com/termuxofficialteam-byte/ITACHI/releases/latest)
 [![Build](https://github.com/termuxofficialteam-byte/ITACHI/actions/workflows/build.yml/badge.svg)](https://github.com/termuxofficialteam-byte/ITACHI/actions/workflows/build.yml)
 [![Licence: Proprietary](https://img.shields.io/badge/licence-Proprietary-red)](LICENSE)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)
 
-### [Download the installer](https://github.com/termuxofficialteam-byte/ITACHI/releases/latest)
+### Source code only — no EXE or binary release is attached
 
 ![The ITACHI cockpit, with demo data](docs/images/cockpit.jpg)
 
@@ -24,7 +23,7 @@ ITACHI plans your day, remembers what you tell it, explains things with pictures
 
 **Contents:** [What it does](#what-it-does) · [Install](#install) · [Give it an AI](#give-it-an-ai) · [Use it](#use-it) · [Privacy](#privacy) · [Build it yourself](#build-it-yourself) · [Known limits](#known-limits) · [Contributing](#contributing) · [Licence](#licence)
 
-The official Windows installer is free to download. The source code is proprietary and is provided publicly for viewing on GitHub; see [LICENSE](LICENSE) before using the source. ITACHI uses an online AI service with your own key, or a model that runs on your graphics card.
+This repository publishes source code and project documentation only; no EXE or binary release is included. The source is proprietary and publicly viewable on GitHub; see [LICENSE](LICENSE). ITACHI uses an online AI service with your own key, or a model that runs on your graphics card.
 
 > This is an early version made by one person with the help of AI. Expect rough edges.
 
@@ -43,13 +42,9 @@ The official Windows installer is free to download. The source code is proprieta
 
 ## Install
 
-1. Download `ITACHI-Setup-0.9.0.exe` from the [latest release](https://github.com/termuxofficialteam-byte/ITACHI/releases/latest) and run it. It needs 64-bit Windows 11, or Windows 10 version 2004 or newer, about 300 MB, and no administrator rights.
-2. Windows may say **"Windows protected your PC"**, because the installer isn't signed with a paid certificate. Compare the file's SHA-256 with the one in `SHA256.txt` on the same page, then choose *More info*, *Run anyway*. If they differ, don't run it.
+This source-only repository does not contain an installer. Authorized maintainers can build a self-contained Windows x64 installer using the steps in [Build it yourself](#build-it-yourself). Contact Termux Developer for an official binary release.
 
-   ```powershell
-   Get-FileHash .\ITACHI-Setup-0.9.0.exe
-   ```
-3. ITACHI opens, and its first page asks for an AI key.
+![First-run AI settings screen](docs/images/first-steps.jpg)
 
    ![The first page of the settings](docs/images/first-steps.jpg)
 
