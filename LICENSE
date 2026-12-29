@@ -1,0 +1,19 @@
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Copyright © 2026 Termux Developer <termuxofficialteam@gmail.com>. All rights reserved.
+
+This notice applies only to project materials that Termux Developer owns or is authorized to license. Third-party software, models, typefaces, trademarks, artwork, and other materials remain subject to their respective owners and license terms; see NOTICE.md and docs/THIRD_PARTY_LICENSES.md.
+
+LIMITED PERMISSION FOR OFFICIAL RELEASES
+You may download and run an official, unmodified ITACHI binary release for your personal, non-commercial use. This limited permission does not grant permission to modify, reverse engineer, repackage, redistribute, sublicense, sell, or host the binary or any modified version, except where applicable law does not allow that restriction.
+
+NO SOURCE-CODE REUSE PERMISSION
+Except for the limited permissions required to access and use GitHub's service, no license or other permission is granted to use, reproduce, copy outside GitHub, modify, adapt, translate, create derivative works from, compile for redistribution, distribute, publish, sublicense, sell, or commercialize the project source code or project materials. You may not remove copyright notices or claim the project or its materials as your own. Any additional permission must be obtained in writing from Termux Developer.
+
+PUBLIC GITHUB REPOSITORY
+Because this repository is public, GitHub's Terms of Service allow users to view and fork it through GitHub. This notice does not override those platform terms. A GitHub fork does not grant permission to use, modify, or redistribute project materials outside the rights GitHub's Terms grant for the service. See https://docs.github.com/site-policy/github-terms/github-terms-of-service.
+
+NO WARRANTY
+The project is provided "AS IS" to the maximum extent permitted by applicable law. No warranty is given for the project or any official release.
+
+For written permission, contact termuxofficialteam@gmail.com.
